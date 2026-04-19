@@ -12,6 +12,6 @@ Feature: Footer
 
     Examples:
       | item               | linkName                           | expectedTitle                    |
-      | responsibleGaming  | Jeu responsable                    | Le guide Betclic du Jeu responsable    |
       | termsAndConditions | Conditions générales d'utilisation | Conditions générales des sites Betclic |
+      | responsibleGaming  | Jeu responsable                    | Le guide Betclic du Jeu responsable    |
       | privacyPolicy      | Respect de la vie privée           | POLITIQUE VIE PRIVÉE ET COOKIES        |

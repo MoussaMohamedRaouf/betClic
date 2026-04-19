@@ -7,7 +7,7 @@ Feature: Offering Search
   @noResult
   Scenario: No result found
     Given a user coming to Betclic
-    When the user searches matches or competitions with the input Réverbère
+    When the user searches matches or competitions with the input Korem
     Then the user should should see an error message as search result
       | expectedTitle   | expectedDescription                                                 |
       | Pas de résultat | Aucun joueur, match ou compétition trouvé. Vérifie ta saisie ou essaie une autre recherche. |
