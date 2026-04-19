@@ -29,7 +29,7 @@ class OfferSearchFragment {
     const currentTextTitle = await I.grabTextFrom(this.noResultTextTitle);
     const expectedTitle = dataTable.parse().hashes()[0].expectedTitle;
     const currentTextDescription = await I.grabTextFrom(
-      this.noResultTextDescription
+      this.noResultTextDescription,
     );
     const expectedDescription = dataTable
       .parse()

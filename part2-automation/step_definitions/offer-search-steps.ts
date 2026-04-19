@@ -5,7 +5,7 @@ Before(() => {
 });
 
 When(
-  "the user searches matches or competitions with the input {string}",
+  /the user searches matches or competitions with the input (.*)/,
   async (input: string) => {
     await offerSearchFragment.typeInTheSearch(input);
   }
