@@ -10,4 +10,4 @@ output/
 Thumbs.db
 
 # intelliJ
-.idea
+.idea.DS_Store
